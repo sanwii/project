@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GuitarShop — Аксессуары для гитары</title> 
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+ rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo">GuitarShop</a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#about">О магазине</a></li>
+                    <li><a href="#catalog">Каталог</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="container hero-inner">
+                <h1>Аксессуары для гитары<br><span class="text-muted">Всё, что нужно для комфортной игры</span></h1>
+                <p class="hero-subtitle">Качественные ремни, каподастры, медиаторы и другие аксессуары с быстрой доставкой.</p>
+                <a href="#catalog" class="btn btn-primary">Смотреть каталог</a>
+            </div>
+        </section>
+
+        <section id="about" class="section section-light">
+            <div class="container">
+                <div class="two-col-grid">
+                    <div class="about-text">
+                        <h2>О магазине</h2>
+                        <p>GuitarShop специализируется на аксессуарах для гитаристов: от расходников до профессиональных решений. Мы тщательно подбираем ассортимент, чтобы каждый покупатель нашёл именно то, что ему нужно.</p>
+                        <p>Наша цель — сделать выбор простым и приятным, а покупку — удобной и безопасной.</p>
+                    </div>
+                    <div class="about-image">
+                       <div class="placeholder-img" aria-hidden="true">
+                            <img src="Img/магазин.jpg" alt="" class="about-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+  <section class="section" id="nowinki">
+            <div class="container">
+                <h2>Новинки сезона</h2>
+        
+        <div id="newProductsCarousel" class="carousel slide" data-bs-ride="carousel">
+         
+            <ol class="carousel-indicators">
+                <li data-bs-target="#newProductsCarousel" data-bs-slide-to="0" class="active"></li>
+                <li data-bs-target="#newProductsCarousel" data-bs-slide-to="1"></li>
+                <li data-bs-target="#newProductsCarousel" data-bs-slide-to="2"></li>
+            </ol>
+            
+            <div class="carousel-inner">
+                
+                <div class="carousel-item active">
+                    <img src="Img/чехолл.jpg" class="now" alt="Новый товар 1">
+                </div>
+                
+                <div class="carousel-item">
+                    <img src="Img/медиаторыы.jpg" class="now" alt="Новый товар 2">
+                </div>
+                
+                <div class="carousel-item">
+                    <img src="Img/держательь.jpg" class="now" alt="Новый товар 3">
+                </div>
+            </div>
+            
+           
+            <button class="carousel-control-prev" type="button" data-bs-target="#newProductsCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Предыдущий</span>
+            </button>
+            
+            <button class="carousel-control-next" type="button" data-bs-target="#newProductsCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Следующий</span>
+            </button>
+                 </div>
+            </div>
+        </section>
+
+        <section id="catalog" class="section">
+            <div class="container">
+                <header class="section-header">
+                    <h2>Каталог товаров</h2>
+                    <p class="section-desc">Популярные аксессуары для акустических и электрогитар</p>
+                </header>
+                <div class="products-grid">
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="Img/ремень гитарный.jpg" alt="Ремень для гитары">
+                        </div>
+                        <div class="product-info">
+                            <h3>Ремень для гитары</h3>
+                            <p class="product-short">Кожаный ремень с мягкой подкладкой. Регулируемая длина.</p>
+                            <ul class="specs-list">
+                                <li>Материал: кожа</li>
+                                <li>Длина: регулируемая</li>
+                                <li>Цвет: коричневый</li>
+                            </ul>
+                            <div class="product-footer">
+                                <span class="price">2 500 ₽</span>
+                                <button class="btn btn-outline">В корзину</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="Img/тюнер.jpg" alt="Тюнер для гитары">
+                        </div>
+                        <div class="product-info">
+                            <h3>Тюнер для гитары</h3>
+                            <p class="product-short">Компактный тюнер-прищепка для быстрой настройки инструмента.</p>
+                            <ul class="specs-list">
+                                <li>Тип: клипса</li>
+                                <li>Питание: батарейка CR2032</li>
+                                <li>Точность: ±1 цент</li>
+                            </ul>
+                            <div class="product-footer">
+                                <span class="price">1 200 ₽</span>
+                                <button class="btn btn-outline">В корзину</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="Img/каподастр.jpg" alt="Каподастр">
+                        </div>
+                        <div class="product-info">
+                            <h3>Каподастр</h3>
+                            <p class="product-short">Лёгкий каподастр с надёжной фиксацией. Подходит для всех типов гитар.</p>
+                            <ul class="specs-list">
+                                <li>Материал: алюминий</li>
+                                <li>Совместимость: все типы гитар</li>
+                                <li>Цвет: серебристый</li>
+                            </ul>
+                            <div class="product-footer">
+                                <span class="price">900 ₽</span>
+                                <button class="btn btn-outline">В корзину</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="Img/медиаторы.jpg" alt="Набор медиаторов">
+                        </div>
+                        <div class="product-info">
+                            <h3>Набор медиаторов</h3>
+                            <p class="product-short">Набор из 12 медиаторов разной толщины для разных стилей игры.</p>
+                            <ul class="specs-list">
+                                <li>Количество: 12 шт.</li>
+                                <li>Толщина: 0.5–1.0 мм</li>
+                                <li>Материал: нейлон</li>
+                            </ul>
+                            <div class="product-footer">
+                                <span class="price">350 ₽</span>
+                                <button class="btn btn-outline">В корзину</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="Img/гитарный чехол.jpg" alt="чехол">
+                        </div>
+                        <div class="product-info">
+                            <h3>Чехол для гитары</h3>
+                            <p class="product-short">Лёгкий и недорогой вариант из нейлона или полиэстера.</p>
+                            <ul class="specs-list">
+                                <li>Материал: нейлон,полиэстер</li>
+                                <li>Тип чехла: мягкий</li>
+                                <li>Цвет: черный</li>
+                            </ul>
+                            <div class="product-footer">
+                                <span class="price">500 ₽</span>
+                                <button class="btn btn-outline">В корзину</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="Img/держат..jpg" alt="чехол">
+                        </div>
+                        <div class="product-info">
+                            <h3>Держатель для гитары</h3>
+                            <p class="product-short">Она лёгкая, сконструирована специально для гитар.</p>
+                            <ul class="specs-list">
+                                <li>Материал: металл</li>
+                                <li>Тип крепления: настенный</li>
+                                <li>Цвет: черный</li>
+                            </ul>
+                            <div class="product-footer">
+                                <span class="price">300 ₽</span>
+                                <button class="btn btn-outline">В корзину</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="Img/ремешок.jpg" alt="чехол">
+                        </div>
+                        <div class="product-info">
+                            <h3>ремешок для гитары</h3>
+                            <p class="product-short">Она лёгкая, сконструирована специально для гитар.</p>
+                            <ul class="specs-list">
+                                <li>Материал: кожа</li>
+                                <li>Цвет: черный,коричневый</li>
+                            </ul>
+                            <div class="product-footer">
+                                <span class="price">800 ₽</span>
+                                <button class="btn btn-outline">В корзину</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="Img/стойка.webp" alt="стойка">
+                        </div>
+                        <div class="product-info">
+                            <h3>Стойка для гитары</h3>
+                            <p class="product-short">Она лёгкая, сконструирована специально для гитар.</p>
+                            <ul class="specs-list">
+                                <li>Материал: дерево</li>
+                                <li>Тип: подставка </li>
+                                <li>Цвет: черный</li>
+                            </ul>
+                            <div class="product-footer">
+                                <span class="price">2000 ₽</span>
+                                <button class="btn btn-outline">В корзину</button>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="contacts" class="section section-light">
+            <div class="container">
+                <h2>Контакты</h2>
+                <div class="contacts-grid">
+                    <div class="contact-item">
+                        <strong>Email</strong>
+                        <p>info@guitartshop.ru</p>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Телефон</strong>
+                        <p>+7 (918) 687-37-13</p>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Адрес</strong>
+                        <p>г. Краснодар, ул. Симферопольская</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>2026 GuitarShop. Все права защищены.</p>
+            <div class="footer-links">
+                <span>Оферта</span>
+                <span>Политика конфиденциальности</span>
+                <span>Условия возврата</span>
+            </div>
+        </div>
+    </footer>
+
+    
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
